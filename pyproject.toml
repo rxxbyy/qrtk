@@ -1,0 +1,15 @@
+[project]
+name = "qr-generator"
+version = "0.1.0"
+description = "Basic QR code generator desktop app (Tkinter)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "qrcode>=8.0",
+    "pillow>=10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.21.0",
+]
